@@ -1,0 +1,6 @@
+Source A – Agency-Type Data: UTKFace
+Access Link: https://www.kaggle.com/datasets/jangedoo/utkface-new 
+Source B – Surveillance-Like Data: LFW (Labeled Faces in the Wild)
+Access Link: https://www.kaggle.com/datasets/jessicali9530/lfw-dataset
+Source C – Social Media–Type Data: Face Detection Photos and Labels
+Access Link: https://www.kaggle.com/datasets/trainingdatapro/face-detection-photos-and-labels
